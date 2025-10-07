@@ -5,62 +5,69 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>AJT Systems and Solutions - Antonio's Links</title>
   <style>
+    @import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
     body {
-      font-family: Arial, sans-serif;
-      background: #fff;
-      color: #000;
+      font-family: 'Press Start 2P', cursive;
+      background: #111;
+      color: #00ffea;
       text-align: center;
       margin: 0;
-      padding: 40px 0;
+      padding: 60px 0;
     }
+
     h2 {
-      font-weight: bold;
-      margin-bottom: 8px;
+      font-size: 20px;
+      margin-bottom: 10px;
+      color: #ff00ff;
+      text-shadow: 2px 2px #000;
     }
+
     h3 {
-      font-weight: normal;
+      font-size: 14px;
       margin-top: 0;
-      margin-bottom: 30px;
-      letter-spacing: 2px;
+      margin-bottom: 40px;
+      color: #00ffff;
+      text-shadow: 1px 1px #000;
     }
-    table {
-      margin: 0 auto;
-      border-collapse: collapse;
+
+    .link-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 25px;
+    }
+
+    .link-box {
+      display: inline-block;
+      background: #222;
+      border: 3px solid #00ffea;
+      border-radius: 4px;
       width: 320px;
-    }
-    td {
-      padding: 14px 0;
-      border-bottom: 1px solid #ccc;
-      font-size: 18px;
-    }
-    a {
-      color: #000;
-      text-decoration: underline;
-    }
-    a:hover {
+      padding: 18px;
       text-decoration: none;
+      color: #00ffea;
+      font-size: 12px;
+      transition: all 0.2s ease-in-out;
+      box-shadow: 0 0 10px #00ffea, 0 0 20px #00ffea inset;
+    }
+
+    .link-box:hover {
+      background: #00ffea;
+      color: #111;
+      box-shadow: 0 0 15px #ff00ff, 0 0 25px #ff00ff inset;
+      transform: translateY(-4px);
     }
   </style>
 </head>
 <body>
   <h2>AJT Systems and Solutions</h2>
   <h3>Antonio Terrazas</h3>
-  <table>
-    <tr>
-      <td>
-        <a href="mailto:aterrazas2021@gmail.com">📧 Email: aterrazas2021@gmail.com</a>
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <a href="tel:+19513579782">📞 Phone: (951) 357-9782</a>
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <a href="https://www.linkedin.com/in/antonio-terrazas" target="_blank">💼 LinkedIn: antonio-terrazas</a>
-      </td>
-    </tr>
-  </table>
+
+  <div class="link-container">
+    <a href="mailto:aterrazas2021@gmail.com" class="link-box">Email: aterrazas2021@gmail.com</a>
+    <a href="tel:+19513579782" class="link-box">Phone: (951) 357-9782</a>
+    <a href="https://www.linkedin.com/in/antonio-terrazas" target="_blank" class="link-box">LinkedIn: antonio-terrazas</a>
+  </div>
 </body>
 </html>
